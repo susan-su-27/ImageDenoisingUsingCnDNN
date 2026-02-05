@@ -1,0 +1,1 @@
+Implemented deep learning models using CNN and DNN architectures to remove noise from images. Trained and evaluated models using image datasets, applied noise injection, and measured performance using quantitative metrics to improve visual quality.
